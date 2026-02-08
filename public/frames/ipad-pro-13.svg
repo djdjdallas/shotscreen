@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1366 1024" width="1366" height="1024" fill="none">
+  <defs>
+    <!-- Bezel shape = outer rounded rect minus inner screen cutout -->
+    <mask id="screen-cutout">
+      <rect width="1366" height="1024" rx="36" ry="36" fill="white"/>
+      <rect x="40" y="40" width="1286" height="944" rx="12" ry="12" fill="black"/>
+    </mask>
+
+    <!-- iPad Pro bezel gradient -->
+    <linearGradient id="bezel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222222"/>
+      <stop offset="50%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#131313"/>
+    </linearGradient>
+
+    <!-- Horizontal gradient for top/bottom edges -->
+    <linearGradient id="edge-grad-h" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2a2a2a"/>
+      <stop offset="50%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#2a2a2a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer bezel with screen cutout -->
+  <rect width="1366" height="1024" rx="36" ry="36" fill="url(#bezel-grad)" mask="url(#screen-cutout)"/>
+
+  <!-- Thin inner edge highlight around screen -->
+  <rect x="40" y="40" width="1286" height="944" rx="12" ry="12" fill="none" stroke="#333333" stroke-width="1"/>
+
+  <!-- Outer edge highlight -->
+  <rect x="0.5" y="0.5" width="1365" height="1023" rx="36" ry="36" fill="none" stroke="#333333" stroke-width="1"/>
+
+  <!-- Front camera on the long (top) edge, centered - landscape orientation -->
+  <circle cx="683" cy="20" r="5" fill="#0a0a0a"/>
+  <circle cx="683" cy="20" r="5" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+  <circle cx="683" cy="20" r="3" fill="#111111"/>
+  <!-- Lens reflection -->
+  <circle cx="682" cy="19" r="1.2" fill="#1a1a2a" opacity="0.4"/>
+
+  <!-- Subtle Apple logo placeholder in bottom bezel (very subtle) -->
+  <!-- Keeping it clean - no logo, just the frame -->
+
+  <!-- Magnetic connector area (subtle line on one edge for Apple Pencil) -->
+  <line x1="1366" y1="380" x2="1366" y2="644" stroke="#252525" stroke-width="1"/>
+</svg>

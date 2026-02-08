@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 873 1782" width="873" height="1782" fill="none">
+  <defs>
+    <!-- Bezel shape = outer rounded rect minus inner screen cutout -->
+    <mask id="screen-cutout">
+      <rect width="873" height="1782" rx="50" ry="50" fill="white"/>
+      <rect x="30" y="30" width="813" height="1722" rx="36" ry="36" fill="black"/>
+    </mask>
+
+    <!-- Pixel-style bezel gradient: slightly warmer dark -->
+    <linearGradient id="bezel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="50%" stop-color="#1c1c1c"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+
+    <linearGradient id="btn-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2e2e2e"/>
+      <stop offset="100%" stop-color="#1c1c1c"/>
+    </linearGradient>
+
+    <!-- Mask for the punch-hole camera cutout -->
+    <mask id="punch-hole-mask">
+      <rect width="873" height="1782" fill="white"/>
+      <circle cx="436.5" cy="62" r="14" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- Outer bezel with screen cutout -->
+  <rect width="873" height="1782" rx="50" ry="50" fill="url(#bezel-grad)" mask="url(#screen-cutout)"/>
+
+  <!-- Punch-hole camera -->
+  <circle cx="436.5" cy="62" r="14" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <circle cx="436.5" cy="62" r="11" fill="#0a0a0a"/>
+  <circle cx="436.5" cy="62" r="6" fill="#111111"/>
+  <!-- Lens reflection -->
+  <circle cx="434" cy="59" r="2.5" fill="#1a1a2a" opacity="0.5"/>
+
+  <!-- Thin inner edge highlight -->
+  <rect x="30" y="30" width="813" height="1722" rx="36" ry="36" fill="none" stroke="#353535" stroke-width="1"/>
+
+  <!-- Outer edge highlight -->
+  <rect x="0.5" y="0.5" width="872" height="1781" rx="50" ry="50" fill="none" stroke="#353535" stroke-width="1"/>
+
+  <!-- Right-side button: Power -->
+  <rect x="870" y="390" width="3" height="80" rx="1.5" ry="1.5" fill="url(#btn-grad)"/>
+
+  <!-- Left-side buttons: Volume Up -->
+  <rect x="0" y="420" width="3" height="70" rx="1.5" ry="1.5" fill="url(#btn-grad)"/>
+  <!-- Volume Down -->
+  <rect x="0" y="510" width="3" height="70" rx="1.5" ry="1.5" fill="url(#btn-grad)"/>
+</svg>
